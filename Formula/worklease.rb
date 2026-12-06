@@ -5,23 +5,23 @@ class Worklease < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/brettinternet/worklease/releases/download/v1.14.0/worklease-v1.14.0-macos-arm64.tar.gz"
-      sha256 "1b4ab71bc3427689302f844a2808a1081e798f3e64bca45802233d30bc32a0b9"
+      url "https://github.com/brettinternet/worklease/releases/download/v1.15.0/worklease-v1.15.0-macos-arm64.tar.gz"
+      sha256 "b376c867e2face67579f1f93b0dcdf6af9a8a28042b55fd1be3d651a32f9c576"
     end
     on_intel do
-      url "https://github.com/brettinternet/worklease/releases/download/v1.14.0/worklease-v1.14.0-macos-x64.tar.gz"
-      sha256 "ab40e7872297605609fe875ab7047bfe33e2c07c7bac71d0b4cf28199448d39f"
+      url "https://github.com/brettinternet/worklease/releases/download/v1.15.0/worklease-v1.15.0-macos-x64.tar.gz"
+      sha256 "c46f29ca0c4c9a3c14dd2b9d30d5a672f977474eb020849833f24f6559d0054d"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/brettinternet/worklease/releases/download/v1.14.0/worklease-v1.14.0-linux-arm64.tar.gz"
-      sha256 "a748b4493f27812a8f9cf5df8fc3c4b80cc68fa24813924b7bc0ef30bbe5a8ec"
+      url "https://github.com/brettinternet/worklease/releases/download/v1.15.0/worklease-v1.15.0-linux-arm64.tar.gz"
+      sha256 "9ea0a490c88f65ca3effbeb2a220c6224ce49c69076da922fd7491de191c6d7a"
     end
     on_intel do
-      url "https://github.com/brettinternet/worklease/releases/download/v1.14.0/worklease-v1.14.0-linux-x64.tar.gz"
-      sha256 "a25d31d5b21a9a077fe29384efb0d784b9a3ed3aee4bf17e51b9b72bafb67f1b"
+      url "https://github.com/brettinternet/worklease/releases/download/v1.15.0/worklease-v1.15.0-linux-x64.tar.gz"
+      sha256 "3fea273c35ddde995c2c8e7c0f7710c184d5637c32fa48249e4744e06cff15fe"
     end
   end
 

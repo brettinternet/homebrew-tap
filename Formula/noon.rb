@@ -5,23 +5,23 @@ class Noon < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/brettinternet/noon/releases/download/v0.20.1/noon-v0.20.1-macos-arm64.tar.gz"
-      sha256 "c222115e702e9b7d8ea244bca6236e0aa9eb8a8ed74393c8f7647f83ea2655d3"
+      url "https://github.com/brettinternet/noon/releases/download/v0.21.0/noon-v0.21.0-macos-arm64.tar.gz"
+      sha256 "a7cf767e03a514f47ac7e7fae99654c93d77c16629a792a8d8732fd90c142153"
     end
     on_intel do
-      url "https://github.com/brettinternet/noon/releases/download/v0.20.1/noon-v0.20.1-macos-x64.tar.gz"
-      sha256 "06540805403f19d76e080d80d233d911e73bbd670d7293b77c7fb5584ee32968"
+      url "https://github.com/brettinternet/noon/releases/download/v0.21.0/noon-v0.21.0-macos-x64.tar.gz"
+      sha256 "4f1e09fc852df80cae9b9cde0dced99961662e55831aedc07de6f750604c55f9"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/brettinternet/noon/releases/download/v0.20.1/noon-v0.20.1-linux-arm64.tar.gz"
-      sha256 "d3b8dcf5c83df7f2359ea97ed96abf97edfbcca3ddfcb360fdd0d8f2cd78dcc5"
+      url "https://github.com/brettinternet/noon/releases/download/v0.21.0/noon-v0.21.0-linux-arm64.tar.gz"
+      sha256 "2b2c35366f1c928546a2979092598635b588849569805be8b08463f21b13dc8d"
     end
     on_intel do
-      url "https://github.com/brettinternet/noon/releases/download/v0.20.1/noon-v0.20.1-linux-x64.tar.gz"
-      sha256 "13a433e92fd7f1a6b033d78c91bc2561c7981c07d1a927a5c13d6d6b3fb28062"
+      url "https://github.com/brettinternet/noon/releases/download/v0.21.0/noon-v0.21.0-linux-x64.tar.gz"
+      sha256 "2df604b4657b6f414dc1dc16865dafd746603d1393f17e4fab8bac9d8523ecdf"
     end
   end
 

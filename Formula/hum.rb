@@ -5,23 +5,23 @@ class Hum < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/brettinternet/hum/releases/download/v0.20.1/hum-0.20.1-macos-arm64.tar.gz"
-      sha256 "55171cbad0aded874a99552633623c86ec056d6e618290b102efe5572612ddad"
+      url "https://github.com/brettinternet/hum/releases/download/v0.21.0/hum-0.21.0-macos-arm64.tar.gz"
+      sha256 "dc181e556bac3cecebdffe860c96323a0e51d692bd21746df1a105ff37a34aae"
     end
     on_intel do
-      url "https://github.com/brettinternet/hum/releases/download/v0.20.1/hum-0.20.1-macos-x64.tar.gz"
-      sha256 "bdabd2fd08bee02e0a8914f5b300437df488a6bfd1b950537a6a25108b1c691c"
+      url "https://github.com/brettinternet/hum/releases/download/v0.21.0/hum-0.21.0-macos-x64.tar.gz"
+      sha256 "d059e9bbbaf5e78fdb9e5117d68b92531e00cef527f98a00ea550340aa4c57df"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/brettinternet/hum/releases/download/v0.20.1/hum-0.20.1-linux-arm64.tar.gz"
-      sha256 "e75851dbeb203b154abfdc15d191284798d01cf6c9196b8e5fe09044766d9a84"
+      url "https://github.com/brettinternet/hum/releases/download/v0.21.0/hum-0.21.0-linux-arm64.tar.gz"
+      sha256 "b2c6d33fa9c0971d2a075c1fa5fbcc4e878ad6e48d4ff42dda4b8fbb19fa6779"
     end
     on_intel do
-      url "https://github.com/brettinternet/hum/releases/download/v0.20.1/hum-0.20.1-linux-x64.tar.gz"
-      sha256 "08736c37585d36f5eff39746adedd354da8ac02884ab118da21c9117a1f70d91"
+      url "https://github.com/brettinternet/hum/releases/download/v0.21.0/hum-0.21.0-linux-x64.tar.gz"
+      sha256 "e9ef8be948bcb7faf300dfb8af47f802b32a7caee0e61c4a369424f8f2ce4320"
     end
   end
 
