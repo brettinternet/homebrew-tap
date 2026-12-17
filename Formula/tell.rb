@@ -5,23 +5,23 @@ class Tell < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/brettinternet/tell/releases/download/v0.9.0/tell-v0.9.0-macos-arm64.tar.gz"
-      sha256 "c3e6bb7494c4196928f605342377561c9baf0c8bedbfc4f1969ec85c67163fe5"
+      url "https://github.com/brettinternet/tell/releases/download/v0.11.2/tell-v0.11.2-macos-arm64.tar.gz"
+      sha256 "72da92618ca84d560d8953831bd1e5be8fe98d54fd8f889f8c7dd29e78a66ffe"
     end
     on_intel do
-      url "https://github.com/brettinternet/tell/releases/download/v0.9.0/tell-v0.9.0-macos-x64.tar.gz"
-      sha256 "e45f609531b0edca05a8db881ed008403ef20f1dfacffb7c87a46b2febe7834c"
+      url "https://github.com/brettinternet/tell/releases/download/v0.11.2/tell-v0.11.2-macos-x64.tar.gz"
+      sha256 "fbf60131121d8ce464785dcd0241c1dee0db49d45f8e4c3ed663442231f64445"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/brettinternet/tell/releases/download/v0.9.0/tell-v0.9.0-linux-arm64.tar.gz"
-      sha256 "5fed670f787f06a0dca37d9fc39b6d16f0f13366128bf569d8094cdfebfd1a4c"
+      url "https://github.com/brettinternet/tell/releases/download/v0.11.2/tell-v0.11.2-linux-arm64.tar.gz"
+      sha256 "847d57f3eeb4ff3edcbc51bf31a3e5362c135d0c480521f8b1a5e9b47471d4ef"
     end
     on_intel do
-      url "https://github.com/brettinternet/tell/releases/download/v0.9.0/tell-v0.9.0-linux-x64.tar.gz"
-      sha256 "df96719ebbf1c35d348256d86eae7bcef41a879f80f2248683bb7b5ce1a7f0d4"
+      url "https://github.com/brettinternet/tell/releases/download/v0.11.2/tell-v0.11.2-linux-x64.tar.gz"
+      sha256 "3c12131e1ce72e87ab737573a519f6e2d5b135f65a7130d28bbd39c445d86fe7"
     end
   end
 
