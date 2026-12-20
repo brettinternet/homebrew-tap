@@ -99,5 +99,8 @@ def update(name, config)
   puts "#{name} #{version}"
 end
 
-names = ARGV.empty? ? FORMULAE.keys : ARGV
-names.each { |name| update(name, FORMULAE.fetch(name) { abort "unsupported formula: #{name}" }) }
+names = ARGV.empty? ? FORMULAE.keys : ARGV.uniq
+names.each do |name|
+  abort "unsupported formula: #{name}" unless FORMULAE.key?(name)
+end
+names.each { |name| update(name, FORMULAE.fetch(name)) }
