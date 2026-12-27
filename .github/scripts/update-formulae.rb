@@ -65,7 +65,8 @@ def release_checksums(repository, version)
       fields = line.split
       abort "#{repository}: invalid checksum line: #{line}" unless fields.length == 2 && fields[0].match?(/\A[0-9a-f]{64}\z/)
 
-      asset = File.basename(fields[1])
+      asset_name = fields[1].delete_prefix("*")
+      asset = File.basename(asset_name)
       abort "#{repository}: duplicate checksum for #{asset}" if checksums.key?(asset)
 
       checksums[asset] = fields[0]
