@@ -5,23 +5,23 @@ class Bl < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/brettinternet/backlog/releases/download/v0.24.1/bl_darwin_arm64.tar.gz"
-      sha256 "46663bf711a666d34e938fb4b2d3275745fe03d156996068097fd10bcfb9e1b3"
+      url "https://github.com/brettinternet/backlog/releases/download/v0.25.0/bl_darwin_arm64.tar.gz"
+      sha256 "2823d488ba115c0722ae4cad9659c78d4eac280bbebfa63769360ceab7bdfeea"
     end
     on_intel do
-      url "https://github.com/brettinternet/backlog/releases/download/v0.24.1/bl_darwin_amd64.tar.gz"
-      sha256 "b89c6be3ce5a07d846d5b1e3b42489dfe0340e5bbbeb3c6ab9ec0ef71dc8fd75"
+      url "https://github.com/brettinternet/backlog/releases/download/v0.25.0/bl_darwin_amd64.tar.gz"
+      sha256 "682517997bb705b4b9d9dc041c0fe220f9aa0d5ce982e765a3fd6608c3fd0e98"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/brettinternet/backlog/releases/download/v0.24.1/bl_linux_arm64.tar.gz"
-      sha256 "25775af364c9906362f9117f6fbe0cde4ac17619beffa3632e2b3a18208a1f13"
+      url "https://github.com/brettinternet/backlog/releases/download/v0.25.0/bl_linux_arm64.tar.gz"
+      sha256 "33103d181945a77a721054668238fc6f1aacda5b008589693ef69a2af737b231"
     end
     on_intel do
-      url "https://github.com/brettinternet/backlog/releases/download/v0.24.1/bl_linux_amd64.tar.gz"
-      sha256 "3efc8559a1ad241a73ec89776f1e7d9bc63cf68c2246875e4e974dd1b019ae1f"
+      url "https://github.com/brettinternet/backlog/releases/download/v0.25.0/bl_linux_amd64.tar.gz"
+      sha256 "a48d0f0c13f750590de0b66dba8054ea63548ccc1e9fafef4dff961d1a92cef9"
     end
   end
 
