@@ -5,23 +5,23 @@ class Acred < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/brettinternet/acred/releases/download/v0.1.0/acred-v0.1.0-macos-arm64.tar.gz"
-      sha256 "6f76565010831294b5c1ed118b8bbba9073ac6f846f9113614ff7b0b7dcd6af8"
+      url "https://github.com/brettinternet/acred/releases/download/v0.1.1/acred-v0.1.1-macos-arm64.tar.gz"
+      sha256 "b82220c72cbc01edd28d0a555c31ea63db92d0eff22916f52a1d2386d8e7ef4a"
     end
     on_intel do
-      url "https://github.com/brettinternet/acred/releases/download/v0.1.0/acred-v0.1.0-macos-x64.tar.gz"
-      sha256 "d22874c24972b5f55137c3391bf6c5322167f601126aab7f8c67c7300d281e9f"
+      url "https://github.com/brettinternet/acred/releases/download/v0.1.1/acred-v0.1.1-macos-x64.tar.gz"
+      sha256 "90cbc4dcd65dca7732948ad6615f215b75c145fa3d5457730f5f1a108319bfbb"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/brettinternet/acred/releases/download/v0.1.0/acred-v0.1.0-linux-arm64.tar.gz"
-      sha256 "1d70ce3069460515eeecfef10cf157a0277a591d6a551e7fba4d126a180375bc"
+      url "https://github.com/brettinternet/acred/releases/download/v0.1.1/acred-v0.1.1-linux-arm64.tar.gz"
+      sha256 "a590073f52a38455e19f9cbaf1dc13097d2ff3db8987c6cf58cfbb3ecca86b05"
     end
     on_intel do
-      url "https://github.com/brettinternet/acred/releases/download/v0.1.0/acred-v0.1.0-linux-x64.tar.gz"
-      sha256 "1a8ff93c6a70e36453513d341722319c69bce182a278e624caf54b22794f39c6"
+      url "https://github.com/brettinternet/acred/releases/download/v0.1.1/acred-v0.1.1-linux-x64.tar.gz"
+      sha256 "349bc8069383ac6240e7daa9621260454e870e4c13a4fb49d1d027283daff577"
     end
   end
 
