@@ -26,8 +26,15 @@ class Tell < Formula
   end
 
   def install
-    # Homebrew strips the archive's single top-level bin directory.
-    bin.install "tell"
+    if File.exist?("Tell.app")
+      # macOS archives hold bin/tell and Tell.app; tell finds the app beside
+      # bin/ of its resolved path.
+      bin.install "bin/tell"
+      prefix.install "Tell.app"
+    else
+      # Homebrew strips the archive's single top-level bin directory.
+      bin.install "tell"
+    end
   end
 
   test do
