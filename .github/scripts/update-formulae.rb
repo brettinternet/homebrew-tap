@@ -16,6 +16,11 @@ OWNER = "brettinternet"
 # asset's names for macOS arm64, macOS x64, Linux arm64, and Linux x64, in the
 # order the formula lists them.
 FORMULAE = {
+  "acred" => {
+    repository: "acred",
+    asset: "acred-v%{version}-%{platform}.tar.gz",
+    platforms: %w[macos-arm64 macos-x64 linux-arm64 linux-x64],
+  },
   "bl" => {
     repository: "backlog",
     asset: "bl_%{platform}.tar.gz",

@@ -9,6 +9,7 @@ brew install brettinternet/tap/bl
 
 | Formula | Project |
 | --- | --- |
+| `acred` | [acred](https://github.com/brettinternet/acred): fills saved credentials and TOTP codes in Chrome for people and coding agents |
 | `bl` | [backlog](https://github.com/brettinternet/backlog): keyboard-first terminal backlog for people and coding agents |
 | `hum` | [Hum](https://github.com/brettinternet/hum): local development process supervisor |
 | `noon` | [Noon](https://github.com/brettinternet/noon): repository job scheduler |
